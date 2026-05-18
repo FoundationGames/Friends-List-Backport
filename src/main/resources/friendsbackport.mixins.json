@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "foundationgames.friendsbackport.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "authlib.YggdrasilAuthenticationServiceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "MinecraftMixin",
+    "OptionsMixin",
+    "PauseScreenMixin",
+    "TitleScreenMixin"
+  ]
+}

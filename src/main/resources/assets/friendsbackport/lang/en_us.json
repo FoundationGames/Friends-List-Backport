@@ -1,0 +1,29 @@
+{
+  "options.friendsbackport.status_visibility": "Show",
+
+  "options.friendsbackport.status.everything": "Activity",
+  "options.friendsbackport.status.online_only": "Online",
+  "options.friendsbackport.status.always_offline": "Offline",
+
+  "options.friendsbackport.status.everything.tooltip": "Friends can see when you are online, and whether you are in a world or server.",
+  "options.friendsbackport.status.online_only.tooltip": "Friends can see when you are online. They cannot see if you are in a world or server.",
+  "options.friendsbackport.status.always_offline.tooltip": "You will appear offline to friends.",
+
+  "gui.friendsbackport.friends_loading": "Retrieving friends...",
+  "gui.friendsbackport.invites_loading": "Retrieving invites...",
+
+  "gui.friendsbackport.header.in_game": "In Game (%s)",
+  "gui.friendsbackport.header.online": "Online (%s)",
+  "gui.friendsbackport.header.offline": "Offline (%s)",
+  "gui.friendsbackport.header.inbox": "Inbox (%s)",
+  "gui.friendsbackport.header.sent": "Sent (%s)",
+
+  "hint.friendsbackport.search_friends": "Search friends...",
+
+  "presence.friendsbackport.online": "Online",
+  "presence.friendsbackport.offline": "Offline",
+  "presence.friendsbackport.singleplayer": "In a private game",
+  "presence.friendsbackport.multiplayer_server": "On a server",
+  "presence.friendsbackport.multiplayer_peer": "In an open game",
+  "presence.friendsbackport.multiplayer_realm": "In a realm"
+}

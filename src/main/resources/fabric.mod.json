@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "friendsbackport",
+	"version": "${version}",
+	"name": "Friends List Backport",
+	"description": "Backports access to the friends list and peer multiplayer to older Minecraft versions",
+	"authors": [
+		"FoundationGames"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/friendsbackport/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"foundationgames.friendsbackport.FriendsBackportMod"
+		]
+	},
+	"mixins": [
+		"friendsbackport.mixins.json"
+	],
+	"accessWidener": "friendsbackport.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.18.6",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
